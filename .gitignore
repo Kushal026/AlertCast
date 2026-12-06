@@ -1,0 +1,11 @@
+# Compiled Windows executables
+server.exe
+client.exe
+
+# Temporary/editor files
+*.obj
+*.o
+*.tmp
+*.log
+.vscode/
+.idea/
